@@ -25,3 +25,4 @@
 | 19 | [19-israeli-market.md](19-israeli-market.md) | 2026-11-22 | בוא נפתח את זה בשוק הישראלי |
 | 20 | [20-regrade.md](20-regrade.md) | 2026-11-22 | שיערוך של הסוכן לציון כרגע |
 | 21 | [21-phase-a-prototype.md](21-phase-a-prototype.md) | 2026-11-22 | אב טיפוס קטן (מומלץ) |
+| 22 | [22-add-reflections.md](22-add-reflections.md) | 2026-11-29 | פז דחף |
