@@ -26,3 +26,4 @@
 | 20 | [20-regrade.md](20-regrade.md) | 2026-11-22 | שיערוך של הסוכן לציון כרגע |
 | 21 | [21-phase-a-prototype.md](21-phase-a-prototype.md) | 2026-11-22 | אב טיפוס קטן (מומלץ) |
 | 22 | [22-add-reflections.md](22-add-reflections.md) | 2026-11-29 | פז דחף |
+| 23 | [23-final-regrade.md](23-final-regrade.md) | 2026-11-29 | תריץ סוכן על הכל שיעריך ציון |
