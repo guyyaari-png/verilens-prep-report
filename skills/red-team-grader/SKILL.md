@@ -19,7 +19,9 @@ description: Red team. Grades the whole submission out of 100 against the assign
    - real numbered prompts;
    - Skills files;
    - README with screenshots;
-   - PRD.
+   - PRD;
+   - charts built in Python, with the code in the repo;
+   - a clickable repository link inside the PDF.
 3. Look at every PDF page.
 4. Spot-check at least 5 numbers against their live sources.
 5. Check internal consistency: budget, schedule, requirement counts.

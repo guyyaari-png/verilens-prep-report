@@ -11,7 +11,8 @@ description: Detector. Checks every bibliography entry exists and every cited nu
 1. For every entry in `references.bib` that has a URL, open it (WebFetch, or WebSearch if the page fails). Check that it exists and that the title, author or organisation, and date match.
 2. For every `\cite{key}` in `chapters/`, check that the specific claim or number in **that sentence** is in the source. Numbers come first.
 3. Flag uncited numbers that look like external facts, as opposed to the team's own targets or estimates.
-4. Flag secondary sources (blogs, aggregators) where a primary source exists, and name the primary.
+4. Claims that a competitor **lacks** a feature ("not stated", "no X"): check the competitor's home page and product page, and record the date checked. A missing sentence in one page is not evidence.
+5. Flag secondary sources (blogs, aggregators) where a primary source exists, and name the primary.
 
 ## Output
 `work/review/NN-sources-check.md`:
