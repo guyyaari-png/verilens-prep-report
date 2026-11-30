@@ -1,0 +1,4 @@
+matplotlib>=3.7
+numpy
+scipy
+python-bidi>=0.4
