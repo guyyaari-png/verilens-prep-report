@@ -12,7 +12,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib import font_manager
 from matplotlib.patches import Patch
-from bidi.algorithm import get_display
+try:
+    from bidi.algorithm import get_display
+except ImportError:  # only needed for matplotlib < 3.10
+    get_display = None
 
 _NATIVE_BIDI = tuple(int(x) for x in matplotlib.__version__.split(".")[:2]) >= (3, 10)
 
